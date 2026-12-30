@@ -40,3 +40,12 @@ A pass is `3 passed`. Balances 50 and 7, amount 20, land at 30 and 27. Amount 51
 | Proof | Nothing here is proved. |
 
 Si vis pacem, para bellum.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
